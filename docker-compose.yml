@@ -1,0 +1,15 @@
+
+ services:
+   dbatabase:
+     image: postgres:16-alpine
+     env_file:
+       - .env
+
+
+   api:
+    build:
+       context: .
+       dockerfile: Dockerfile
+    container_name: myapp
+    restart: always
+    
